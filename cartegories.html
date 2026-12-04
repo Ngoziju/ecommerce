@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+      <nav>
+        <div class="logo">
+            <div class="nav-logo-icon navbar-logo-icon"><i class="fa-solid fa-bolt"></i></div>
+            <span class="nav-logo-text navbar-logo-text"><span class="volt-word" style="color: #ffff;">Volt</span><span class="boost-word">Boost</span></span>
+           
+        </div>
+
+        <ul id="menuList">
+            <li><a href="nart.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="cartegories.html" class="active">Categories</a></li>
+            <li><a href="swap.html">Swap</a></li>
+            <li><a href="reviews.css">Reviews</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="visit.html" class="btn">Visit</a></li>
+            <li><a href="cart.html" class="cart-btn" ><i class="fa-solid fa-cart-shopping"></i>Cart</a>
+            </i></li>
+        </ul>
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="menuList" onclick="toggleMenu()">
+            <i class="fa fa-bars"></i>
+        </button>
+    </nav>
+
+    </nav>
+    <section class="hero" id="bag">
+        <div class="hero-content">
+        <h1>Latest Tech gadget & Accessories For Your Technology And Homemade Use </h1>
+        <small>Top rated electronics and high-tech accessories for your lifestyle</small>
+        <div class="hero-img">
+        
+        </div>
+        </div>
+    </section>
+        <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="nav-logo-icon"><i class="fa-solid fa-bolt"></i></div>
+          <span class="nav-logo-text">Volt<span>Boost</span></span>
+        </div>
+        <p>Abuja's most trusted gadget store. Premium devices, tested and warranted before they reach your hands.</p>
+        <div class="footer-social">
+          <a class="social-btn" href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a class="social-btn" href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a class="social-btn" href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          <a class="social-btn" href="#"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a onclick="showPage('categories')">All Products</a></li>
+          <li><a onclick="showPage('categories')">Phones</a></li>
+          <li><a onclick="showPage('categories')">Laptops</a></li>
+          <li><a onclick="showPage('categories')">Audio</a></li>
+          <li><a onclick="showPage('categories')">Gaming</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a onclick="showPage('swap')">Device Swap</a></li>
+          <li><a>Repairs</a></li>
+          <li><a>Bulk Orders</a></li>
+          <li><a>Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a onclick="showPage('visit')">Visit Us</a></li>
+          <li><a onclick="showPage('reviews')">Reviews</a></li>
+          <li><a onclick="showPage('faq')">FAQ</a></li>
+          <li><a>Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 VoltBoost. All rights reserved.</span>
+      <span>Made with <i class="fa-solid fa-bolt" style="color:var(--volt);"></i> in Abuja, Nigeria</span>
+    </div>
+  </footer>
+</div>
+    <script src="cart.js"></script>
+</body>
+</html>

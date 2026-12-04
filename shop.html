@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="shop.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="mask-icon" href="safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="stylesheet" href="https://images.unsplash.com/...">
+</head>
+<body>
+    <nav>
+          <a class="brand" href="nart.html" aria-label="VoltBoost home">
+            <span class="brand-mark" aria-hidden="true">
+              <i class="fa-solid fa-bolt"></i>
+            </span>
+            VoltBoost
+        </a>
+        <ul id="menuList">
+            <li><a href="nart.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="cartegories.html">Categories</a></li>
+            <li><a href="swap.html">Swap</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="visit.html" >Visit</a></li>
+            <li>
+                <a href="cart.html" class="cart-btn" aria-label="Shopping cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>Cart</span>
+                    <span class="cart-badge" id="nav-cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+
+        <button id="menuToggle" class="menu-toggle" style="color: rgb(247, 93, 247);" aria-label="Toggle navigation" aria-expanded="false" aria-controls="menuList" onclick="toggleMenu()">
+            <i class="fa fa-bars" style="color: rgb(247, 93, 247)"></i>
+        </button>
+    </nav>
+
+    <main>
+    <section class="video-container" aria-labelledby="welcome-heading">
+        <video id="bgVideo" autoplay muted loop playsinline poster="fallback-image.jpg">
+            <source src="16pro.mp4" type="video/mp4">
+            <source src="airpod.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class="content">
+            <span class="welcome-eyebrow">Official Gadgets Store</span>
+            <h1 id="welcome-heading">Welcome to VoltBoost</h1>
+            <p>Shop authentic smartphones, laptops, accessories and smart devices  carefully selected, competitively priced and delivered across Nigeria.</p>
+            <div class="welcome-actions">
+                <a class="welcome-btn welcome-btn-primary" href="#shop">Shop now</a>
+                <a class="welcome-btn welcome-btn-secondary" href="#featured">View featured</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span> New arrivals • Free delivery in Lagos</span>
+          <h1 id="hero-heading">
+            Gadgets that <span class="grad">move you</span> forward.
+          </h1>
+          <p class="lead">
+            Discover handpicked phones, laptops, smartwatches, audio gear and smart home devices —
+            all backed by authentic warranties and fast nationwide delivery across Nigeria.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#shop">
+              Shop the collection
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#featured">View featured</a>
+          </div>
+          <div class="hero-stats" aria-label="Store highlights">
+            <div class="stat"><b>12k+</b><span>Happy customers</span></div>
+            <div class="stat"><b>48h</b><span>Nationwide delivery</span></div>
+            <div class="stat"><b>100%</b><span>Authentic products</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <video class="hero-video" autoplay muted loop playsinline poster="airpod.jpg">
+            <source src="airpod.mp4" type="video/mp4">
+          </video>
+          <div class="floating-card fc-1">
+            <span class="chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+              </svg>
+            </span>
+            <div>
+              <b>Fast charging</b>
+              <span>Up to 100W USB-C</span>
+            </div>
+          </div>
+          <div class="floating-card fc-2">
+            <span class="chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1 3-6z"/>
+              </svg>
+            </span>
+            <div>
+              <b>4.9★ rated</b>
+              <span>By 8,200+ buyers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOP ============ -->
+    <section class="shop" id="shop" aria-labelledby="shop-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="shop-heading">Shop all gadgets</h2>
+            <p>Browse our full catalogue. Filter by category or search for exactly what you need.</p>
+          </div>
+          <span class="muted" id="result-count">Showing 12 products</span>
+        </div>
+
+        <!-- Search -->
+        <form class="search-form" role="search" onsubmit="event.preventDefault();">
+          <label class="search-label" for="product-search">Search products</label>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="M21 21l-4.3-4.3"/>
+            </svg>
+            <input
+              id="product-search"
+              class="search-input"
+              type="search"
+              name="q"
+              placeholder="Search gadgets, phones, laptops & accessories..."
+              aria-label="Search products"
+              autocomplete="off"
+            />
+            <button class="search-submit" type="submit">Search</button>
+          </div>
+        </form>
+
+        <!-- Categories -->
+        <p class="categories-label" id="categories-label">Categories</p>
+        <div class="categories" role="group" aria-labelledby="categories-label" id="categories">
+          <button class="cat-btn" type="button" aria-pressed="true" data-cat="all">All Gadgets</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="phones">Phones</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="laptops">Laptops</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="smartwatches">Smartwatches</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="audio">Headphones &amp; Earbuds</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="speakers">Speakers</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="power">Power Banks &amp; Chargers</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="gaming">Gaming Gadgets</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="smarthome">Smart Home Devices</button>
+          <button class="cat-btn" type="button" aria-pressed="false" data-cat="accessories">Accessories</button>
+        </div>
+
+        <!-- Product grid -->
+        <ul class="product-grid" id="product-grid" aria-label="Products">
+          <!-- Cards injected by JS -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED ============ -->
+    <section class="featured" id="featured" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="featured-heading">Featured gadgets</h2>
+            <p>Editor's picks — the most talked-about devices this month.</p>
+          </div>
+        </div>
+        <ul class="product-grid" id="featured-grid" aria-label="Featured products"></ul>
+      </div>
+    </section>
+
+    <!-- ============ BEST SELLERS ============ -->
+    <section class="bestsellers" id="bestsellers" aria-labelledby="bestsellers-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="bestsellers-heading">Best sellers</h2>
+            <p>Loved by thousands of Nigerians — our highest-rated products of the year.</p>
+          </div>
+        </div>
+        <ul class="product-grid" id="bestsellers-grid" aria-label="Best selling products"></ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA / NEWSLETTER ============ -->
+    <section class="cta-strip" id="contact" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-card">
+          <h2 id="cta-heading">Get ₦5,000 off your first order</h2>
+          <p>Subscribe to the Nexora newsletter for early access to drops, exclusive deals and gadget reviews.</p>
+          <form class="cta-form" onsubmit="event.preventDefault(); showToast('Thanks! Check your inbox for your discount code.');">
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input id="newsletter-email" type="email" required placeholder="you@example.com" autocomplete="email" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+ 
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="about">
+    <div class="container">
+      <div class="footer-grid footer">
+        <div>
+          <a class="brand" href="nart.html" aria-label="VoltBoost home">
+            <span class="brand-mark" aria-hidden="true">
+              <i class="fa-solid fa-bolt"></i>
+            </span>
+            VoltBoost
+          </a>
+          <p style="margin-top:12px; max-width: 40ch;">
+            Nigeria's premium destination for authentic gadgets curated, tested, and delivered with care.
+          </p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#shop">All gadgets</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#bestsellers">Best sellers</a></li>
+            <li><a href="#">Deals</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help centre</a></li>
+            <li><a href="#">Shipping &amp; returns</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Nexora</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Nexora Technologies Ltd. All rights reserved.</span>
+        <span>Made with care in Lagos 🇳🇬</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="shop.js"></script>
+</body>
+</html>
